@@ -2,14 +2,14 @@
   "schemaVersion": "1.0",
   "product": "Jarvis",
   "channel": "executive-preview",
-  "version": "0.3.190",
-  "build": 3191,
-  "commit": "71ad1cdc1835f087fd49c53e98d6e365a8c0c5eb",
-  "zip": "https://github.com/JT5D/jarvis-releases/releases/download/native-v0.3.190/Jarvis-0.3.190.app.zip",
-  "sha256": "5653607e20928c98d2b1613dcff9d973545e81c2f4f06034300cd5d8938deb11",
-  "dmg": "https://github.com/JT5D/jarvis-releases/releases/download/native-v0.3.190/Jarvis-0.3.190-ExecutivePreview.dmg",
-  "dmgSha256": "9195e09d64a0911979875a8311586be39e4a1284d85b40aeb939f119d2c9898c",
+  "version": "0.3.191",
+  "build": 3192,
+  "commit": "728886a21db81226e155e6a165d49e304e5e9df4",
+  "zip": "https://github.com/JT5D/jarvis-releases/releases/download/native-v0.3.191/Jarvis-0.3.191.app.zip",
+  "sha256": "a27b77b8b61e6a9b28536a0567bab915cf711f9d4997bdb09e09b28512c85223",
+  "dmg": "https://github.com/JT5D/jarvis-releases/releases/download/native-v0.3.191/Jarvis-0.3.191-ExecutivePreview.dmg",
+  "dmgSha256": "a8b7ec6511606f7ba4ae0bb5182b714ee9a07faaec672bbd2646633d4d1377a7",
   "minimumMacOS": "15.0",
   "architecture": "local-first",
-  "publishedAt": "2026-12-10T19:47:42.443Z"
+  "publishedAt": "2026-12-10T20:17:18.320Z"
 }
